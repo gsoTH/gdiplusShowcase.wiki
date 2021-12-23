@@ -1,3 +1,5 @@
+Diese Quellcodehilfe enthält eine Auswahl von Inhalten der [.NET Dokumentation zu GDI+](https://docs.microsoft.com/de-de/dotnet/api/system.drawing.graphics?view=dotnet-plat-ext-6.0#methods). Dort können weitere Methoden gefunden werden.
+
 # Punkt-Objekte
 * Konstruktor z.B.: **Point(int x, int y)**
 * Eigenschaften: X, Y (jeweils int)
