@@ -1,12 +1,5 @@
 # MouseClick()
 
-|               | Feld                                           | Typ   | Beschreibung                                                                   |
-|---------------|------------------------------------------------|-------|--------------------------------------------------------------------------------|
-| Methodenkopf  | `_MouseClick(object sender, MouseEventArgs e)` |       |                                                                                |
-| Eigenschaften | `e.Location`                                  | Point | x + y Koordinaten des Klicks, bezogen auf die Form (nicht auf den Bildschirm). |
-|               | `e.X`                                            | int   | x-Koordinate des Klicks                                                        |
-|               | `e.Y`                                            | int   | y-Koordinate des Klicks                                                        |
-
 Dieses Event wird ausgelöst, sobald ein Benutzer mit der Maus auf die Oberfläche unseres Programms klickt. 
 
 Durch das kleine e können wir, genau wie z.B. beim Paint()-Event, auf verschiedene Eigenschaften des Maus-Klicks zugreifen. Ein typisches Beispiel wäre e.X oder e.Y, wodurch wir die Position des Klick-Events erhalten.
