@@ -1,12 +1,13 @@
 # Punkt-Objekte
-* Konstruktor z.B.: Point(int x, int y)
+* Konstruktor z.B.: **Point(int x, int y)**
 * Eigenschaften: X, Y (jeweils int)
-* Size-Objekte
-* Konstruktor z.B.: Size(int width, int height)
+
+# Size-Objekte
+* Konstruktor z.B.: **Size(int width, int height)**
 * Eigenschaften: Width, Height (jeweils int)
 
 # Rechteck-Objekte
-* Konstruktor z.B.: Rectangle(int x, int y, int width, int height)
+* Konstruktor z.B.: **Rectangle(int x, int y, int width, int height)**
 * Eigenschaften: X, Y, Width, Height (jeweils int)
 * bool Contains(Point pt); // Treffer prüfen in Rechteck
 * bool Contains(Rectangle rect);
@@ -46,7 +47,9 @@
 * g.DrawString(text, this.Font, textBrush, x, y);
 
 # Tortenstück zeichnen
-* startWinkel: von 3 Uhr (x-Achsenrichtung) aus, oeffnungsWinkel: Größe des Tortenstücks Rechteck/Quadrat gibt Ellipse/Kreis an in der das/die Tortenstück/e liegen sollen 
+startWinkel: von 3 Uhr (x-Achsenrichtung) aus, 
+oeffnungsWinkel: Größe des Tortenstücks 
+Rechteck/Quadrat gibt Ellipse/Kreis an in der das/die Tortenstück/e liegen sollen 
 * g.FillPie(brush, new Rectangle(10,10, 100, 100), startWinkel, oeffnungsWinkel); 
 * g.DrawPie(pen, new Rectangle(10,10, 100, 100), 15, 90);
 
